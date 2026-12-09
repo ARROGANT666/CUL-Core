@@ -18,3 +18,7 @@ pip install -r requirements.txt
 ```
 
 Additional code and resources will be added over time.
+
+## Limitations and Future Work
+
+Nevertheless, our findings remain primarily empirical: CUL relies on static scores computed at $\theta_0$ and short empirical probes without a unified theoretical characterization of optimal forgetting orders. Moreover, although CUL reduces average variance, unlearning trajectories can still exhibit noticeable sensitivity to random order seeds and specific model or benchmark settings; extending CUL to dynamic re-scoring and larger-scale models remains future work.
